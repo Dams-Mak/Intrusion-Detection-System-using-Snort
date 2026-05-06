@@ -1,0 +1,95 @@
+.header
+{
+	height:100px;
+	width:100%;
+	background-color:#FFFFFF;
+	//background-image:url(web-header-950922MY.jpg);
+	background-repeat:no-repeat;
+	border-bottom:5px solid blue;
+	border-radius:10px;
+
+	
+}
+.menu
+{
+	height:30px;
+	width:100%;
+	margin-top:45px;
+	//border:1px solid black;
+	
+}
+
+
+ul
+{
+	padding:0px;
+	margin:0px;
+	list-style-type:none;
+}
+ul li
+{
+	display:inline-block;
+	padding-right:30px;
+	padding-left:15px;
+	marging:0px;
+	position:relative;
+	//background-color:red;
+	//display:none;
+}
+li ul
+{
+	
+}
+ul li ul li
+{
+	display:none;
+	position:absolute;
+}
+li a
+{
+	
+	//border:2px ridge green;
+	text-decoration:none;
+}
+li a:hover ul li
+{
+	display:block;
+}
+
+
+
+
+.content
+{
+	height:600px;
+	width:100%;
+	//background-color:#999999;
+	border-color:#000000;
+	border:thin;
+}
+.footer
+{
+	height:150px;
+	width:100%;
+	background-color:#9966FF;
+	//background-image:url(web-header-950922MY.jpg);
+	background-repeat:no-repeat;
+	border-bottom:thick;
+	border-color:#FF0000;
+}
+body {
+background-color:white;
+font: 1em/1.618 Helvetica, Sans-serif;
+color: rgba(255, 255, 255, .5);
+ 
+}
+
+a {
+color: #000000;
+text-decoration: none;
+font-family:Arial, Helvetica, sans-serif;
+font-style:solid;
+font-size:18px;
+}
+
+

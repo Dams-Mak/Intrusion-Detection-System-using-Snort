@@ -1,0 +1,181 @@
+ 
+<!doctype html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#" class="">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width">
+	<link rel="stylesheet" href="http://w3bits.com/wp-content/themes/bits2/labs.css">
+	<title>Animated 3d Earth with CSS - W3Bits</title>
+	
+<!-- This site is optimized with the Yoast SEO plugin v3.5 - https://yoast.com/wordpress/plugins/seo/ -->
+<link rel="canonical" href="http://w3bits.com/labs/css-earth/" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Animated 3d Earth with CSS - W3Bits" />
+<meta property="og:description" content="3d Rotating Earth with CSS3" />
+<meta property="og:url" content="http://w3bits.com/labs/css-earth/" />
+<meta property="og:site_name" content="W3Bits" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:description" content="3d Rotating Earth with CSS3" />
+<meta name="twitter:title" content="Animated 3d Earth with CSS - W3Bits" />
+<meta name="twitter:site" content="@w3bits_" />
+<meta name="twitter:creator" content="@w3bits_" />
+<!-- / Yoast SEO plugin. -->
+
+<link rel='dns-prefetch' href='//s.w.org' />
+<link rel='stylesheet' id='double-opt-in-for-download-plugin-styles-css'  href='http://w3bits.com/wp-content/plugins/double-opt-in-for-download/public/assets/css/style.css?ver=2.1.3' type='text/css' media='all' />
+<link rel='https://api.w.org/' href='http://w3bits.com/wp-json/' />
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="http://w3bits.com/xmlrpc.php?rsd" />
+<link rel='shortlink' href='http://w3bits.com/?p=2395' />
+<link rel="alternate" type="application/json+oembed" href="http://w3bits.com/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fw3bits.com%2Flabs%2Fcss-earth%2F" />
+<link rel="alternate" type="text/xml+oembed" href="http://w3bits.com/wp-json/oembed/1.0/embed?url=http%3A%2F%2Fw3bits.com%2Flabs%2Fcss-earth%2F&#038;format=xml" />
+</style>
+<style>
+body {
+background-color:white;
+font: 1em/1.618 Helvetica, Sans-serif;
+color: rgba(255, 255, 255, .5);
+ 
+}
+
+a {
+color: #eee;
+text-decoration: none;
+}
+
+.earth {
+
+ background-color:white;
+position: relative;
+width: 200px;
+height: 200px;
+margin: 3em auto;
+background: white url(earthmap.jpg) 0 0 repeat;
+border-radius: 50%;
+-moz-border-radius: 50%;
+-webkit-border-radius: 50%;
+-ms-border-radius: 50%;
+-o-border-radius: 50%;
+background-size: 630px;
+animation: rotate 8s linear infinite;
+-webkit-animation: rotate 8s linear infinite;
+-moz-animation: rotate 4s linear infinite;
+-ms-animation: rotate 4s linear infinite;
+-o-animation: rotate 4s linear infinite;
+-webkit-transition: -webkit-transform 200ms linear;
+-webkit-transform-style: preserve-3d;
+-moz-transition: -moz-transform 200ms linear;
+-moz-transform-style: preserve-3d;
+transition: transform 200ms linear;
+transform-style: preserve-3d;
+box-shadow: inset 20px 0 80px 6px rgba(8, 5, 0, 1);
+-moz-box-shadow: inset 0px 0 0px 0px rgba(0, 0, 0, 1);
+-webkit-box-shadow: inset 0px 0px 0px 0px rgba(0, 0, 0, 1);
+color: #000;
+}
+
+.earth:before {
+content: "";
+position: absolute;
+top: 0%;
+left: 0%;
+width: 100%;
+height: 100%;
+border-radius: 20%;
+-moz-border-radius: 50%;
+-webkit-border-radius: 50%;
+-ms-border-radius: 50%;
+-o-border-radius: 50%;
+<box-shadow: -80px 15px 50px 10px rgba(0,0,0,.9) inset;
+-moz-box-shadow: -80px 15px 80px 10px rgba(0,0,0,.9) inset;
+-webkit-box-shadow: 80px 15px 80px 10px rgba(0,0,0,.9) inset;
+z-index: 2;
+}
+
+.earth:after {
+content: "";
+position: absolute;
+border-radius: 20%;
+-moz-border-radius: 50%;
+-webkit-border-radius: 50%;
+-ms-border-radius: 50%;
+-o-border-radius: 50%;
+width: 100%;
+height: 100%;
+top: 0;
+left: 0;
+opacity: 0.2;
+background: radial-gradient(circle at 100px 100px, #fff, #11111);
+}
+
+
+
+@keyframes rotate {
+0% {background-position: 0 0;}
+100% {background-position: 630px 0;}
+}
+
+
+@-moz-keyframes rotate {
+0% {background-position: 0 0;}
+100% {background-position: 630px 0;}
+}
+
+
+@-webkit-keyframes rotate {
+0% {background-position: 0 0;}
+100% {background-position: 630px 0;}
+}
+
+
+@-ms-keyframes rotate {
+0% {background-position: 0 0;}
+100% {background-position: 630px 0;}
+}
+
+
+@-o-keyframes rotate {
+0% {background-position: 0 0;}
+100% {background-position: 630px 0;}
+}
+
+.title {font-weight: 200; text-align: center; font-size: 2em; margin: .5em 0;}
+
+.wrapper {
+width: 80%;
+margin: 0 auto;
+text-align: center;
+}
+</style></head>
+<body  >
+ 
+	 <div style="width:100%;height:100%;float:left;position:relative;margin:auto" >
+	 <image src="map.jpg" width="100%" height="700px" style="position:relative ;opacity:0.4"></image>
+	<div  style="z-index: -6; position: relative ;left:10px;top: -250px; margin-top: 0px;margin-left:0px;margin-top:0px" class="earth">
+	
+</div>
+ </div>
+
+<script>
+document.getElementById("bup-cb").addEventListener("click", function() {
+document.getElementById("bup").style.display="none";
+}, false);(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-10703354-8', 'w3bits.com');
+ga('require', 'displayfeatures');
+ga('send', 'pageview');
+(function(){
+  var bsa = document.createElement('script');
+     bsa.type = 'text/javascript';
+     bsa.async = true;
+     bsa.src = '//s3.buysellads.com/ac/bsa.js';
+  (document.getElementsByTagName('head')[0]||document.getElementsByTagName('body')[0]).appendChild(bsa);
+})();
+</script>
+<script type='text/javascript' src='http://w3bits.com/wp-content/themes/bits2/js/base.js?ver=1.0.0'></script>
+<script type='text/javascript' src='http://w3bits.com/wp-content/themes/bits2/js/prettify.js?ver=1.0.0'></script>
+<script type='text/javascript' src='http://w3bits.com/wp-includes/js/wp-embed.min.js?ver=4.6.3'></script>
+</body>
+</html>
