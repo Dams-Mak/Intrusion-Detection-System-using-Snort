@@ -11,8 +11,8 @@ import java.sql.SQLException;
 public class DataBaseUtil {
 	public static final String DRIVER =  "oracle.jdbc.driver.OracleDriver";
 	public static final String URL = "jdbc:oracle:thin:@localhost:1521:xe";
-	public static final String PASS = "Daminee"; //username
-	public static final String USER = "system";//password
+	public static final String PASS = ""; //username
+	public static final String USER = "";//password
 
 	public static Connection getConnection() throws ClassNotFoundException,
 			SQLException {
